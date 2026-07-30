@@ -6,7 +6,7 @@ export const companies = [
     slug: "high-dam-general-contracting",
     name: { 
       en: "High Dam General Contracting", 
-      ar: "السد العالي للمقاولات العامة" 
+      ar: "سد العالي للمقاولات العامة" 
     },
     tagline: { 
       en: "General Contracting | Civil | Mechanical | Electrical (MEP)", 
@@ -63,7 +63,7 @@ export const companies = [
   {
     code: "HYK",
     slug: "hayyakom-travel",
-    name: { en: "Hayyakom Travel & Tourism", ar: "هياكم للسفر والسياحة" },
+    name: { en: "Hayyakom Travel & Tourism", ar: "حياكم للسفر والسياحة" },
     tagline: { en: "Corporate Travel | Workforce Mobilization | Recruitment | Visa Assistance", ar: "سفر الشركات | تعبئة القوى العاملة | التوظيف | المساعدة في التأشيرات" },
     role: { en: "Workforce mobility and logistics partner for project-based organizations.", ar: "شريك تنقل القوى العاملة واللوجستيات للمنظمات القائمة على المشاريع." },
     description: { en: "Hayyakom Travel & Tourism manages corporate travel and mobilization requirements for projects and executive operations.", ar: "تدير هياكم للسفر والسياحة متطلبات سفر الشركات وتعبئة القوى العاملة للمشاريع والعمليات التنفيذية." },
