@@ -1,4 +1,4 @@
-//  استيراد الصور من assets
+// استيراد الصور من assets
 import civilImg from "@/assets/images/services/civil.png";
 import mechanicalImg from "@/assets/images/services/mechanical.png";
 import electricalImg from "@/assets/images/services/electrical.png";
@@ -7,6 +7,7 @@ import manpowerImg from "@/assets/images/services/manpower.png";
 import fitoutImg from "@/assets/images/services/fitout.png";
 import medicalImg from "@/assets/images/services/medical.png";
 import mobilizationImg from "@/assets/images/services/mobilization.png";
+import postTensionImg from "@/assets/images/services/post-tensioning.png"; // ✅ صورة الخدمة الجديدة
 
 export const services = [
   {
@@ -153,17 +154,38 @@ export const services = [
       ar: ["علاقات حكومية راسخة", "مديرو حسابات مخصصون", "حلول فعالة من حيث التكلفة", "دعم عملاء على مدار الساعة"],
     },
   },
+  
+  // ✅ الخدمة الجديدة: أنظمة ما بعد الشد
+  {
+    code: "SRV-PTN",
+    slug: "post-tensioning-systems",
+    title: { en: "Post-Tensioning Systems", ar: "أنظمة ما بعد الشد" },
+    company: { en: "High Dam General Contracting", ar: "السد العالي للمقاولات العامة" },
+    shortDescription: { en: "Advanced post-tensioning solutions for large-span structures, parking decks, and high-rise buildings.", ar: "حلول متقدمة لأنظمة ما بعد الشد للمنشآت واسعة الامتداد وأسطح المواقف والمباني الشاهقة." },
+    description: { en: "Our post-tensioning division specializes in designing and installing advanced PT systems for commercial, residential, and industrial structures. We provide complete solutions from engineering design to stressing and grouting.", ar: "يتخصص قسم أنظمة ما بعد الشد لدينا في تصميم وتركيب أنظمة PT متقدمة للمنشآت التجارية والسكنية والصناعية. نقدم حلولاً كاملة من التصميم الهندسي إلى الشد والحقن." },
+    image: postTensionImg,
+    altText: { en: "Post-tensioning systems installation Saudi Arabia", ar: "تركيب أنظمة ما بعد الشد في السعودية" },
+    features: {
+      en: ["Post-tensioned slab systems", "Transfer beams and girders", "Parking structure PT systems", "High-rise building applications", "Bridge and infrastructure PT", "Stressing and grouting services", "PT cable and anchor supply", "Engineering design and detailing"],
+      ar: ["أنظمة البلاط ما بعد الشد", "الكمرات والعوارض الناقلة", "أنظمة PT لهياكل المواقف", "تطبيقات المباني الشاهقة", "PT للجسور والبنية التحتية", "خدمات الشد والحقن", "توريد الكابلات والمراسي", "التصميم الهندسي والتفصيلي"],
+    },
+    advantages: {
+      en: ["Reduced structural thickness", "Longer span capabilities", "Crack-free concrete surfaces", "Faster construction cycles", "Cost-effective solutions", "Certified PT engineers", "International quality standards", "Comprehensive warranty"],
+      ar: ["تقليل سماكة الهيكل الإنشائي", "قدرات امتداد أطول", "أسطح خرسانية خالية من الشقوق", "دورات بناء أسرع", "حلول فعالة من حيث التكلفة", "مهندسو PT معتمدون", "معايير جودة دولية", "ضمان شامل"],
+    },
+  },
 ];
 
 export const capabilityMatrix = {
   capabilities: {
-    en: ["Civil Works", "Mechanical Works", "Electrical Works", "Manpower Supply", "Equipment Rental", "Dewatering & Shoring", "Earthworks", "Corporate Travel & Visa", "Project Mobilization"],
-    ar: ["الأعمال المدنية", "الأعمال الميكانيكية", "الأعمال الكهربائية", "توفير العمالة", "تأجير المعدات", "نزح المياه وتدعيم الحفر", "أعمال الحفر", "سفر الشركات والتأشيرات", "تعبئة المشاريع"],
+    en: ["Civil Works", "Mechanical Works", "Electrical Works", "Manpower Supply", "Equipment Rental", "Dewatering & Shoring", "Earthworks", "Corporate Travel & Visa", "Project Mobilization", "Post-Tensioning Systems"],
+    ar: ["الأعمال المدنية", "الأعمال الميكانيكية", "الأعمال الكهربائية", "توفير العمالة", "تأجير المعدات", "نزح المياه وتدعيم الحفر", "أعمال الحفر", "سفر الشركات والتأشيرات", "تعبئة المشاريع", "أنظمة ما بعد الشد"],
   },
   companies: ["High-Dam GC", "Azal Projects", "Hayyakom Travel"],
   matrix: [
     [true, false, false], [true, false, false], [true, false, false],
     [false, true, false], [false, true, false], [false, true, false],
     [false, true, false], [false, false, true], [true, false, true],
+    [true, false, false], // Post-Tensioning Systems
   ],
 };

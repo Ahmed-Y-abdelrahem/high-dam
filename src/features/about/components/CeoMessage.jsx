@@ -6,7 +6,7 @@ import { motion } from "framer-motion";
 import { Quote } from "lucide-react";
 import Container from "@/components/ui/Container";
 import SectionHeader from "@/components/shared/SectionHeader";
-import ceoImage from "@/assets/images/about/ceo.jpeg";
+import ceoImage from "@/assets/images/about/ceo.png";
 
 export default function CEOMessage() {
   const t = useTranslations('about.ceo');

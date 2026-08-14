@@ -54,7 +54,9 @@
     "manpowerDesc": "Skilled workforce",
     "interiorFitOut": "Interior Fit-Out",
     "interiorFitOutDesc": "Turnkey solutions",
-    "viewAll": "View All Services"
+    "viewAll": "View All Services",
+    "postTensioning": "Post-Tensioning Systems",
+    "postTensioningDesc": "Advanced PT solutions"
   },
   "projects": {
     "overline": "Mega Projects",

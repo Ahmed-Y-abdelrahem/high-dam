@@ -20,6 +20,7 @@ export default function NavLinks({ activeDropdown, setActiveDropdown }) {
     { href: "/services/dewatering-shoring", label: tServices('dewatering'), desc: tServices('dewateringDesc') }, // تم التعديل
     { href: "/services/manpower-equipment", label: tServices('manpower'), desc: tServices('manpowerDesc') }, // تم التعديل
     { href: "/services/interior-fitout", label: tServices('interiorFitOut'), desc: tServices('interiorFitOutDesc') },
+    { href: "/services/post-tensioning-systems", label: tServices('postTensioning'), desc: tServices('postTensioningDesc') },
   ];
 
   // ✅ روابط القطاعات

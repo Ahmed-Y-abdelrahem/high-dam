@@ -1,4 +1,9 @@
-// استيراد الصور من assets
+// استيراد الصور من assets (تم إضافة 4 صور جديدة لمشاريع ما بعد الشد)
+import ptMallImg from "@/assets/images/projects/pt-mall.png";
+import ptTowersImg from "@/assets/images/projects/pt-towers.png";
+import ptMetroImg from "@/assets/images/projects/pt-metro.png";
+import ptWarehouseImg from "@/assets/images/projects/pt-warehouse.png";
+
 import kingFaisalImg from "@/assets/images/projects/king-faisal-hospital.png";
 import haradhImg from "@/assets/images/projects/haradh-gas.png";
 import metroImg from "@/assets/images/projects/riyadh-metro.png";
@@ -18,7 +23,141 @@ import alfakhriaDammam from "@/assets/images/projects/alfakhria-dammam.png";
 import aldohaCommercial from "@/assets/images/projects/aldoha-commercial.png";
 
 export const projects = [
-  // المشاريع القديمة
+  // ==========================================
+  // ✅ المشاريع الجديدة: أنظمة ما بعد الشد (أول 4 مشاريع)
+  // ==========================================
+  {
+    code: "PRJ-001",
+    slug: "post-tensioning-riyadh-park-mall",
+    name: { en: "Riyadh Park Mall Expansion — PT Slabs", ar: "توسعة مول رياض بارك — بلاطات ما بعد الشد" },
+    client: { en: "Al Rajhi Real Estate", ar: "شركة الراجحي العقارية" },
+    sector: { en: "Commercial", ar: "التجاري" },
+    year: "2024–2025",
+    location: { en: "Riyadh, Saudi Arabia", ar: "الرياض، المملكة العربية السعودية" },
+    value: { en: "SAR 45 Million", ar: "45 مليون ريال سعودي" },
+    duration: { en: "18 months", ar: "18 شهراً" },
+    status: { en: "Ongoing", ar: "جاري التنفيذ" },
+    shortDescription: { en: "Post-tensioned flat slab systems for long-span commercial areas.", ar: "أنظمة البلاطات المسطحة ما بعد الشد للمناطق التجارية واسعة الامتداد." },
+    description: { en: "Implementation of advanced post-tensioning systems to eliminate columns and create open, flexible commercial spaces with reduced structural depth.", ar: "تنفيذ أنظمة متقدمة لما بعد الشد لإلغاء الأعمدة وإنشاء مساحات تجارية مفتوحة ومرنة مع تقليل السماكة الإنشائية." },
+    image: ptMallImg,
+    altText: { en: "Post-tensioning systems Riyadh Park Mall", ar: "أنظمة ما بعد الشد مول رياض بارك" },
+    features: {
+      en: ["PT flat slab design and installation", "Multi-strand stressing operations", "Corrosion protection and grouting", "Deflection monitoring"],
+      ar: ["تصميم وتركيب البلاطات المسطحة PT", "عمليات شد الأسلاك متعددة الخيوط", "الحماية من التآكل وحقن الأسمنت", "مراقبة الهبوط والانحراف"],
+    },
+    challenges: {
+      en: ["Coordination with MEP penetrations", "Tight construction schedule", "Precision in tendon profiling"],
+      ar: ["التنسيق مع اختراقات الأعمال الميكانيكية والكهربائية", "جدول بناء ضيق", "الدقة في تشكيل مسار الكابلات"],
+    },
+    solutions: {
+      en: ["3D BIM coordination", "Accelerated curing methods", "Specialized PT surveying team"],
+      ar: ["تنسيق ثلاثي الأبعاد عبر BIM", "طرق المعالجة المتسارعة", "فريق مسح متخصص لأنظمة PT"],
+    },
+    results: {
+      en: ["20% reduction in structural depth", "Column-free retail spaces", "Zero stressing failures"],
+      ar: ["تقليل السماكة الإنشائية بنسبة 20%", "مساحات تجزئة خالية من الأعمدة", "صفر إخفاقات في عمليات الشد"],
+    },
+  },
+  {
+    code: "PRJ-002",
+    slug: "post-tensioning-jeddah-towers",
+    name: { en: "Jeddah Gate Residential Towers", ar: "أبراج بوابة جدة السكنية" },
+    client: { en: "Dar Al Arkan", ar: "دار الأركان" },
+    sector: { en: "Residential", ar: "السكني" },
+    year: "2023",
+    location: { en: "Jeddah, Saudi Arabia", ar: "جدة، المملكة العربية السعودية" },
+    value: { en: "SAR 85 Million", ar: "85 مليون ريال سعودي" },
+    duration: { en: "24 months", ar: "24 شهراً" },
+    status: { en: "Completed", ar: "مكتمل" },
+    shortDescription: { en: "High-rise post-tensioned core and floor systems.", ar: "أنظمة ما بعد الشد للقلب الإنشائي والأرضيات في المباني الشاهقة." },
+    description: { en: "Comprehensive post-tensioning solutions for 40+ story residential towers, ensuring structural integrity and crack-free concrete surfaces.", ar: "حلول شاملة لأنظمة ما بعد الشد لأبراج سكنية تتجاوز 40 طابقاً، مما يضمن السلامة الإنشائية وأسطح خرسانية خالية من الشقوق." },
+    image: ptTowersImg,
+    altText: { en: "Post-tensioning high-rise towers Jeddah", ar: "أنظمة ما بعد الشد للأبراج الشاهقة جدة" },
+    features: {
+      en: ["Shear wall post-tensioning", "Perimeter beam stressing", "High-strength strand supply", "Live load deflection control"],
+      ar: ["ما بعد الشد للجدران القصية", "شد الكمرات المحيطية", "توريد أسلاك شد عالية المقاومة", "التحكم في انحراف الأحمال الحية"],
+    },
+    challenges: {
+      en: ["High-wind load considerations", "Vertical transportation of PT equipment", "Stringent quality inspections"],
+      ar: ["اعتبارات أحمال الرياح العالية", "النقل الرأسي لمعدات PT", "فحوصات جودة صارمة"],
+    },
+    solutions: {
+      en: ["Wind tunnel tested PT design", "Dedicated construction elevators", "Third-party PT certification"],
+      ar: ["تصميم PT مختبر في نفق الرياح", "مصاعد بناء مخصصة", "شهادة طرف ثالث لأنظمة PT"],
+    },
+    results: {
+      en: ["Completed 1 month ahead of schedule", "Zero structural cracks", "Client excellence award"],
+      ar: ["الانتهاء قبل شهر من الجدول الزمني", "صفر شقوق إنشائية", "جائزة التميز من العميل"],
+    },
+  },
+  {
+    code: "PRJ-003",
+    slug: "post-tensioning-riyadh-metro-bridge",
+    name: { en: "Riyadh Metro Viaduct PT Works", ar: "أعمال ما بعد الشد لجسور مترو الرياض" },
+    client: { en: "FAST Consortium", ar: "تحالف FAST" },
+    sector: { en: "Infrastructure", ar: "البنية التحتية" },
+    year: "2022",
+    location: { en: "Riyadh, Saudi Arabia", ar: "الرياض، المملكة العربية السعودية" },
+    value: { en: "SAR 120 Million", ar: "120 مليون ريال سعودي" },
+    duration: { en: "30 months", ar: "30 شهراً" },
+    status: { en: "Completed", ar: "مكتمل" },
+    shortDescription: { en: "Segmental post-tensioning for elevated metro guideways.", ar: "ما بعد الشد القطاعي لممرات المترو المرتفعة." },
+    description: { en: "Execution of external and internal post-tensioning for precast segmental bridge construction, ensuring long-term durability for heavy transit loads.", ar: "تنفيذ أنظمة ما بعد الشد الخارجية والداخلية لبناء الجسور القطاعية الجاهزة، مما يضمن المتانة طويلة الأمد لأحمال النقل الثقيل." },
+    image: ptMetroImg,
+    altText: { en: "Post-tensioning metro viaduct Riyadh", ar: "أنظمة ما بعد الشد لجسور المترو الرياض" },
+    features: {
+      en: ["External tendon installation", "Segmental match-cast alignment", "Epoxy coating and grouting", "Load testing and verification"],
+      ar: ["تركيب الكابلات الخارجية", "محاذاة القطاعات المصبوبة", "الطلاء بالإيبوكسي والحقن", "اختبار والتحقق من الأحمال"],
+    },
+    challenges: {
+      en: ["Precision in segment alignment", "Extreme summer temperatures", "Traffic diversion logistics"],
+      ar: ["الدقة في محاذاة القطاعات", "درجات الحرارة الصيفية القصوى", "لوجستيات تحويل حركة المرور"],
+    },
+    solutions: {
+      en: ["Laser-guided surveying", "Night-time stressing operations", "Dedicated traffic management team"],
+      ar: ["مسح موجه بالليزر", "عمليات الشد الليلية", "فريق مخصص لإدارة حركة المرور"],
+    },
+    results: {
+      en: ["100% compliance with transit standards", "Zero safety incidents", "Seamless integration with metro systems"],
+      ar: ["امتثال 100% لمعايير النقل", "صفر حوادث سلامة", "تكامل سلس مع أنظمة المترو"],
+    },
+  },
+  {
+    code: "PRJ-004",
+    slug: "post-tensioning-jubail-warehouse",
+    name: { en: "Jubail Industrial Logistics Hub", ar: "مركز الجبيل اللوجستي الصناعي" },
+    client: { en: "MODON", ar: "الهيئة السعودية للمدن الصناعية" },
+    sector: { en: "Industrial", ar: "الصناعي" },
+    year: "2023",
+    location: { en: "Jubail, Saudi Arabia", ar: "الجبيل، المملكة العربية السعودية" },
+    value: { en: "SAR 60 Million", ar: "60 مليون ريال سعودي" },
+    duration: { en: "16 months", ar: "16 شهراً" },
+    status: { en: "Completed", ar: "مكتمل" },
+    shortDescription: { en: "Long-span post-tensioned flooring for heavy-load industrial storage.", ar: "أرضيات ما بعد الشد واسعة الامتداد للتخزين الصناعي عالي الأحمال." },
+    description: { en: "Design and execution of post-tensioned industrial flooring capable of withstanding heavy forklift traffic and dynamic loads without joint failures.", ar: "تصميم وتنفيذ أرضيات صناعية ما بعد الشد قادرة على تحمل حركة الرافعات الشوكية الثقيلة والأحمال الديناميكية دون فشل في الفواصل." },
+    image: ptWarehouseImg,
+    altText: { en: "Post-tensioning industrial flooring Jubail", ar: "أرضيات ما بعد الشد الصناعية الجبيل" },
+    features: {
+      en: ["Doubly reinforced PT slabs", "Heavy-duty joint detailing", "Rapid strength concrete", "Floor flatness FF/FL certification"],
+      ar: ["بلاطات PT مزدوجة التسليح", "تفاصيل فواصل للخدمة الشاقة", "خرسانة سريعة اكتساب المقاومة", "شهادة استواء الأرضيات FF/FL"],
+    },
+    challenges: {
+      en: ["Aggressive industrial environment", "Strict flatness tolerances", "Fast-track delivery requirements"],
+      ar: ["بيئة صناعية قاسية", "تفاوتات استواء صارمة", "متطلبات التسليم السريع"],
+    },
+    solutions: {
+      en: ["Corrosion-inhibiting admixtures", "Laser screed technology", "24/7 construction shifts"],
+      ar: ["إضافات مثبطة للتآكل", "تقنية التسوية بالليزر", "ورديات بناء على مدار الساعة"],
+    },
+    results: {
+      en: ["Superior floor flatness achieved", "Zero maintenance in first 2 years", "Early handover to client"],
+      ar: ["تحقيق استواء فائق للأرضيات", "صفر صيانة في أول عامين", "تسليم مبكر للعميل"],
+    },
+  },
+
+  // ==========================================
+  // المشاريع الحالية (كما هي تماماً)
+  // ==========================================
   {
     code: "PRJ-014",
     slug: "king-faisal-hospital-jeddah",
@@ -163,8 +302,6 @@ export const projects = [
       ar: ["المشروع يسير وفق الخطة", "صفر حوادث", "الحفاظ على السلامة الإنشائية", "دعم المجتمع"],
     },
   },
-
-  // المشاريع الجديدة من الجدول (أهم المشاريع)
   {
     code: "PRJ-070",
     slug: "diriyah-retreat-riyadh",

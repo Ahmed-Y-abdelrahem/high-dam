@@ -14,7 +14,9 @@ export default function ServicesGrid() {
     <section className="bg-white py-28">
       <Container>
         <SectionHeader overline={t('overline')} title={t('title')} />
-        <div className="mt-16 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-4">
+        
+        {/* ✅ تم التغيير هنا من lg:grid-cols-4 إلى lg:grid-cols-3 */}
+        <div className="mt-16 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
           {services.map((service, i) => (
             <motion.div
               key={service.code}

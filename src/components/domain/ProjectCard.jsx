@@ -37,18 +37,21 @@ export default function ProjectCard({ project, index }) {
           />
           <div className="absolute inset-0 bg-gradient-to-t from-brand-900/80 via-brand-900/20 to-transparent" />
           
+          {/* حالة المشروع (تبقى في أعلى اليمين كما هي) */}
           {project.status && (
-            <span className="absolute right-4 top-4 rounded-full bg-yellow-500 px-3 py-1 text-[10px] font-bold uppercase tracking-wider text-brand-900 shadow-lg">
+            <span className="absolute right-4 top-4 z-10 rounded-full bg-yellow-500 px-3 py-1 text-[10px] font-bold uppercase tracking-wider text-brand-900 shadow-lg">
               {getText('status')}
             </span>
           )}
           
-          <div className="absolute bottom-4 left-4 flex items-center gap-2 rounded-lg bg-white/10 px-3 py-1.5 backdrop-blur-sm">
+          {/* تاريخ المشروع (أعلى اليسار) */}
+          <div className="absolute bottom-4 left-4 z-10 flex items-center gap-2 rounded-lg bg-white/10 px-3 py-1.5 backdrop-blur-sm">
             <Calendar size={12} className="text-yellow-400" />
             <span className="text-xs font-semibold text-white">{project.year}</span>
           </div>
           
-          <div className="absolute right-4 top-4 z-20 flex h-10 w-10 items-center justify-center rounded-full bg-white/10 backdrop-blur-sm opacity-0 transition-all duration-300 group-hover:opacity-100 group-hover:bg-yellow-500 group-hover:rotate-45">
+          {/* زر السهم (تم نقله إلى أسفل اليمين لتجنب التداخل) */}
+          <div className="absolute bottom-4 right-4 z-20 flex h-10 w-10 items-center justify-center rounded-full bg-white/10 backdrop-blur-sm opacity-0 transition-all duration-300 group-hover:opacity-100 group-hover:bg-yellow-500 group-hover:rotate-45">
             <ArrowUpRight size={18} className="text-white transition-colors duration-300 group-hover:text-brand-900" />
           </div>
         </div>
